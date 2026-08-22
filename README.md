@@ -79,8 +79,5 @@ This project went through several iterations before landing on the current versi
 
 ## Team
 
-Built by a 6-person team as part of a Robotics & Embedded Systems class project. [Add teammate names here.]
+Built by a 6-person team as part of a Robotics & Embedded Systems workshop project. [Team Lead: Pradhyumna Kumar Gade; Engineers: Nihal K, Sanjeev T, Vyshnave B, Sourya Dev K , Sai Avaneesh S.K}
 
-## License
-
-[Add a license here if you want others to be able to reuse this — MIT is a common permissive choice for student projects.]
